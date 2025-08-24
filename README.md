@@ -2,8 +2,8 @@
 
 **Loan Management System** is a full-stack loan application management platform that allows users to apply for loans, upload documents, track application status, view sanction letters, and more. This repository contains the **Angular frontend**.
 
-> 🔗 **Backend Repo**: [Home_loan_Finance Backend](https://github.com/spuffyffets/Home_loan_Finance.git)  
-> 🔗 **Frontend Repo**: [Loan Management System Frontend](https://github.com/spuffyffets/loan-management-system.git)
+> 🔗 **Backend Repo**: [Home_loan_Finance Backend](https://github.com/Janhavi93074/Home_Loan_finance1.git)  
+> 🔗 **Frontend Repo**: [Loan Management System Frontend](https://github.com/Janhavi93074/loan_management_system.git)
 
 ---
 
@@ -63,19 +63,7 @@ loan-management-system/
 
 ```
 
-## 🔧 Setup Instructions
 
-### ✅ Prerequisites
-- 🟢 Node.js & npm installed  
-- 🟢 Angular CLI installed:
-
-```bash
-npm install -g @angular/cli
-
-``` 
-## Installation (Frontend)
-```bash
-git clone https://github.com/spuffyffets/frontend.git
 cd frontend
 npm install
 ng serve --open
@@ -86,16 +74,7 @@ ng serve --open
 ⚠️ Ensure the backend is running on: http://localhost:8080/  (Check Port no:- in application.properties)
 
 
-✅ Make sure CORS is enabled on backend
 
-
-```bash
-git clone https://github.com/spuffyffets/Home_loan_Finance.git
-cd Home_loan_Finance
-
-```
-- Open in IDE (Eclipse/IntelliJ/VSCode)
-- Configure DB (MySQL) and run Spring Boot app
 
 ## ✅ Make sure:
 
@@ -107,5 +86,5 @@ Spring Boot app runs on: http://localhost:8080/ (Check Port no:- in application.
 
 ## ✍️ Author
 
-Suchit Chaudhari
-📧 suchitchaudhari17@gmail.com
+Janhavi Kore
+📧 korejanhavi34@gmail.com
